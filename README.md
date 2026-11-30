@@ -153,8 +153,8 @@ It ignores vector *length*, so a long resume isn't favoured just for having more
 Requirements: **Python 3.10–3.12** and Git.
 
 ```bash
-git clone https://github.com/<your-username>/resume-analyzer-job-matcher.git
-cd resume-analyzer-job-matcher
+git clone https://github.com/abhi2715/resume-matchmaking.git
+cd resume-matchmaking
 
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
