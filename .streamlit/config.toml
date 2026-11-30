@@ -1,0 +1,37 @@
+# ResumeIQ theme — neutral dark navy, one blue accent.
+# Fonts load from Google Fonts and apply to every Streamlit widget.
+[theme]
+base = "dark"
+primaryColor = "#2563EB"            # the one accent: primary button, toggles, focus
+backgroundColor = "#0A1324"
+secondaryBackgroundColor = "#101C33"
+textColor = "#E6ECF5"
+linkColor = "#7AA7FF"
+borderColor = "#1D2A44"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Host Grotesk':https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap"
+headingFont = "'Host Grotesk':https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap"
+headingFontWeights = 500
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.85rem"
+baseFontSize = 16
+dataframeHeaderBackgroundColor = "#0F1A30"
+chartCategoricalColors = ["#4C8DFF", "#94A3B8", "#334155"]
+
+[theme.sidebar]
+backgroundColor = "#08101F"
+secondaryBackgroundColor = "#101C33"
+borderColor = "#1D2A44"
+
+[server]
+# Resumes larger than 5 MB are rejected before they reach our code.
+maxUploadSize = 5
+
+[client]
+# Hide the developer-only "Deploy" button and menu items in production.
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

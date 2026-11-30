@@ -1,0 +1,21 @@
+# --- Core app ---
+streamlit>=1.38
+openai>=1.40
+python-dotenv>=1.0
+
+# --- NLP / semantic matching ---
+sentence-transformers>=3.0
+# CPU-only torch keeps installs (and cloud hosting) small. On Streamlit Cloud /
+# Hugging Face Spaces this resolves to the CPU wheel automatically on Linux via the
+# extra index below.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+# --- Data / PDF / charts ---
+pymupdf>=1.24
+pandas>=2.0
+plotly>=5.20
+numpy
+
+# --- Testing ---
+pytest>=8.0

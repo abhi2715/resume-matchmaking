@@ -1,0 +1,26 @@
+Machine Learning Engineer Intern — NovaMind Analytics
+
+About the role
+NovaMind Analytics is looking for a Machine Learning Engineer Intern to join our applied AI team for a 12-week summer internship. You will help build and ship NLP features that power our document-understanding platform.
+
+What you will do
+- Build and evaluate machine learning models for text classification and information extraction.
+- Write clean, tested Python code for data pipelines using Pandas and NumPy.
+- Experiment with transformer models (Hugging Face, PyTorch) and sentence embeddings for semantic search.
+- Integrate large language model APIs (such as OpenAI) into internal tools.
+- Deploy models behind REST APIs using FastAPI or Flask and containerise them with Docker.
+- Track experiments, analyse results, and present findings to the team.
+
+Required qualifications
+- Currently pursuing a Bachelor's or Master's degree in Computer Science, Data Science, or a related field.
+- Strong programming skills in Python.
+- Solid understanding of machine learning fundamentals (supervised learning, evaluation metrics, overfitting).
+- Experience with scikit-learn, Pandas, and NumPy.
+- Familiarity with SQL and Git.
+- Good communication and teamwork skills.
+
+Preferred qualifications
+- Experience with PyTorch or TensorFlow.
+- Exposure to NLP, transformers, or embeddings.
+- Experience deploying applications with Docker or on a cloud platform (AWS, GCP, or Azure).
+- Experience writing unit tests with pytest.

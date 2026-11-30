@@ -1,0 +1,25 @@
+Frontend Developer Intern — Brightline Studio
+
+About us
+Brightline Studio is a product design agency building fast, accessible web experiences for e-commerce brands.
+
+Responsibilities
+- Build responsive, accessible user interfaces with React and TypeScript.
+- Translate Figma designs into pixel-perfect components using HTML, CSS, and Tailwind CSS.
+- Manage client-side state with Redux or React Context.
+- Integrate frontend components with REST and GraphQL APIs.
+- Write component tests with Jest and React Testing Library.
+- Improve page performance and Core Web Vitals.
+- Collaborate with designers in an Agile team and participate in code reviews.
+
+Requirements
+- Pursuing a degree in Computer Science, Design, or a related field (or equivalent experience).
+- Solid knowledge of JavaScript (ES6+), HTML5, and CSS3.
+- Experience with React and TypeScript.
+- Familiarity with Git and GitHub workflows.
+- An eye for design detail and strong communication skills.
+
+Nice to have
+- Experience with Next.js or Vue.js.
+- Knowledge of web accessibility (WCAG) standards.
+- Experience with Webpack or Vite.
