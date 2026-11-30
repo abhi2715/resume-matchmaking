@@ -38,6 +38,9 @@ h1, h2, h3, h4 { letter-spacing: -0.02em; }
 .stButton > button:hover, .stDownloadButton > button:hover { transform: translateY(-1px); }
 .stButton > button:active, .stDownloadButton > button:active { transform: translateY(0) scale(.98); }
 
+/* Captions: solid muted grey (about 7:1 on navy), never faded by opacity */
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: var(--muted) !important; opacity: 1 !important; }
+
 /* ---------- Sidebar ---------- */
 section[data-testid="stSidebar"] { border-right: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 600; color: var(--ink); letter-spacing: -0.02em; }

@@ -18,6 +18,9 @@ codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+
 codeFontSize = "0.85rem"
 baseFontSize = 16
 dataframeHeaderBackgroundColor = "#0F1A30"
+# Info boxes: light text on a faint blue ground for readable contrast
+blueTextColor = "#D6E4FF"
+blueBackgroundColor = "#13254A"
 chartCategoricalColors = ["#4C8DFF", "#94A3B8", "#334155"]
 
 [theme.sidebar]
